@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Controle de consumo de energia para vários usuários.
-
-O programa usa um arquivo JSON (dados_energia.json) como banco de dados,
-ordenação por inserção implementada manualmente e busca binária por ID.
-Não utiliza sort() nem sorted().
-"""
 
 import json
 from datetime import date, datetime
